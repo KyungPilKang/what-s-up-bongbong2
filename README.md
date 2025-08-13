@@ -25,7 +25,7 @@ Leveraging **YOLO object detection** for real-time monitoring and **multimodal L
 | Category            | Technologies |
 |---------------------|--------------|
 | **OS**              | Windows Server 2016 |
-| **Dashboard**       | Java 1.8+, Tomcat 9+, Python 3.13, FastAPI 0.115.11, MSSQL |
+| **Dashboard**       | Java 1.8+, Tomcat 9+, Python 3.13, FastAPI 0.115.11, MSSQL(SQL Server 2019 EXPRESS) |
 | **Object Detection**| Ultralytics YOLOv8n |
 | **LLM Framework**   | Ollama |
 | **Anomaly Detection Models** | YOLOv8n, openbmb/minicpm-o2.6:8, qwen2.5vl:7b, llava:7b |
